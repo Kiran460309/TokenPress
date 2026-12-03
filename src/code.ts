@@ -8,7 +8,7 @@ figma.ui.onmessage = async (msg: { type: string }) => {
   if (msg.type === "load-tokens") {
     await loadTokens();
   }
-};
+};  
 
 interface CollectionInfo {
   name: string;
